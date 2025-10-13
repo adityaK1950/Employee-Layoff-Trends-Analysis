@@ -2,7 +2,7 @@
 
 ## Author ✍️  
 **Aditya Kakade**  
-Part of the **Data Analyst Portfolio** 💼  
+**Part of the Data Analyst Portfolio** 💼  
 
 ---
 
